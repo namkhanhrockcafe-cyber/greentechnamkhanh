@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-primary: #006d43;
+  --color-primary-container: #00a86b;
+  --color-secondary: #00696b;
+  --color-secondary-container: #56f5f8;
+  --color-tertiary: #705d00;
+  --color-tertiary-container: #ffe16d;
+  --color-background: #f8faf9;
+  --color-surface: #ffffff;
+  --color-on-surface: #191c1c;
+  --color-on-surface-variant: #3d4a41;
+  --color-outline-variant: #bccabe;
+
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+  --radius-5xl: 2.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white/20 shadow-sm;
+}
+
+.radar-grid {
+  background-image: radial-gradient(circle, #bccabe 1px, transparent 1px);
+  background-size: 24px 24px;
+}
